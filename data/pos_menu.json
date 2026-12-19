@@ -1,0 +1,27 @@
+{
+  "restaurant": "Juniper Street Pizza (fictional)",
+  "hours": "11 AM to 10 PM, every day",
+  "categories": [
+    {"name": "PIZZA", "modifiers": ["M1", "M2", "M3", "M4"], "items": [
+      {"plu": "P100", "name": "PZA WORKS", "price_cents": 1699, "available": true},
+      {"plu": "P101", "name": "PZA PEPPERONI", "price_cents": 1399, "available": true},
+      {"plu": "P102", "name": "PZA CHEESE", "price_cents": 1199, "available": true},
+      {"plu": "P103", "name": "PZA VEGGIE", "price_cents": 1499, "available": false}]},
+    {"name": "SIDES", "modifiers": ["M2", "M4"], "items": [
+      {"plu": "S200", "name": "NACHOS", "price_cents": 799, "available": true},
+      {"plu": "S201", "name": "GARLIC KNOTS 6PC", "price_cents": 599, "available": true},
+      {"plu": "S202", "name": "MAC AND CHEESE", "price_cents": 699, "available": true},
+      {"plu": "S203", "name": "WINGS 8PC", "price_cents": 1099, "available": true}]},
+    {"name": "DRINKS", "modifiers": ["M5"], "items": [
+      {"plu": "D300", "name": "HORCHATA", "price_cents": 399, "available": true},
+      {"plu": "D301", "name": "COLA FTN", "price_cents": 249, "available": true},
+      {"plu": "D302", "name": "LEMONADE", "price_cents": 299, "available": true}]}
+  ],
+  "modifiers": {
+    "M1": {"name": "ONION", "price_cents": 100},
+    "M2": {"name": "CHEESE", "price_cents": 150},
+    "M3": {"name": "MUSHROOM", "price_cents": 125},
+    "M4": {"name": "JALAPENO", "price_cents": 75},
+    "M5": {"name": "ICE", "price_cents": 0}
+  }
+}

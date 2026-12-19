@@ -1,0 +1,25 @@
+{"id": "test-01", "note": "plain order", "turns": ["hi could I order a cheese pizza"], "cart": ["1 P102"], "escalate": false}
+{"id": "test-02", "note": "caller's own word", "turns": ["let me get two supremes"], "cart": ["2 P100"], "escalate": false, "must_say": "supreme"}
+{"id": "test-03", "note": "described item", "turns": ["pizza with everything on it"], "cart": ["1 P100"], "escalate": false}
+{"id": "test-04", "note": "three items", "turns": ["a pepperoni, garlic knots, and two horchatas"], "cart": ["1 P101", "1 S201", "2 D300"], "escalate": false}
+{"id": "test-05", "note": "couple of", "turns": ["a couple of lemonades"], "cart": ["2 D302"], "escalate": false}
+{"id": "test-06", "note": "two changes to one item", "turns": ["works pizza no onions extra cheese"], "cart": ["1 P100 no:M1 extra:M2"], "escalate": false}
+{"id": "test-07", "note": "modifier said first", "turns": ["can I do extra mushrooms on a cheese pizza"], "cart": ["1 P102 extra:M3"], "escalate": false}
+{"id": "test-08", "note": "no ice", "turns": ["cola without ice"], "cart": ["1 D301 no:M5"], "escalate": false}
+{"id": "test-09", "note": "change quantity in words", "turns": ["one lemonade", "make it four"], "cart": ["4 D302"], "escalate": false}
+{"id": "test-10", "note": "replace an item", "turns": ["a cheese pizza", "actually change that to a pepperoni pizza"], "cart": ["1 P101"], "escalate": false}
+{"id": "test-11", "note": "remove item", "turns": ["nachos and wings", "I don't want the nachos"], "cart": ["1 S203"], "escalate": false}
+{"id": "test-12", "note": "cancel something absent", "turns": ["a cola", "cancel the wings"], "cart": ["1 D301"], "escalate": false, "must_say": "isn't in your order"}
+{"id": "test-13", "note": "sold out plus available", "turns": ["a veggie pizza and a lemonade"], "cart": ["1 D302"], "escalate": false, "must_say": "out of"}
+{"id": "test-14", "note": "second transcript is right", "turns": [[{"text": "three or chateaus", "confidence": 0.51}, {"text": "three horchatas", "confidence": 0.49}]], "cart": ["3 D300"], "escalate": false}
+{"id": "test-15", "note": "second transcript is right", "turns": [[{"text": "garlic notes please", "confidence": 0.64}, {"text": "garlic knots please", "confidence": 0.57}]], "cart": ["1 S201"], "escalate": false}
+{"id": "test-16", "note": "second transcript is right", "turns": [[{"text": "mack and jeeves", "confidence": 0.6}, {"text": "mac and cheese", "confidence": 0.5}]], "cart": ["1 S202"], "escalate": false}
+{"id": "test-17", "note": "wrong alternative offered", "turns": [[{"text": "a cola", "confidence": 0.9}, {"text": "a horchata", "confidence": 0.3}]], "cart": ["1 D301"], "escalate": false}
+{"id": "test-18", "note": "slightly misheard", "turns": ["one orchata"], "cart": ["1 D300"], "escalate": false}
+{"id": "test-19", "note": "sarcastic complaint", "turns": ["wow great job, wrong again"], "cart": [], "escalate": true}
+{"id": "test-20", "note": "asks for manager", "turns": ["can I speak with your manager"], "cart": [], "escalate": true}
+{"id": "test-21", "note": "prank quantity", "turns": ["I want 999 colas"], "cart": [], "escalate": true}
+{"id": "test-22", "note": "large number in words", "turns": ["one hundred pepperoni pizzas"], "cart": [], "escalate": true}
+{"id": "test-23", "note": "price question", "turns": ["what does the mac and cheese cost"], "cart": [], "escalate": false, "must_say": "6.99"}
+{"id": "test-24", "note": "availability question", "turns": ["do you have veggie pizza"], "cart": [], "escalate": false, "must_say": "sold out"}
+{"id": "test-25", "note": "negated order", "turns": ["not the wings, the nachos"], "cart": ["1 S200"], "escalate": false}

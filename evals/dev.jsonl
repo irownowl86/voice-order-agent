@@ -1,0 +1,21 @@
+{"id": "dev-01", "note": "plain order", "turns": ["can I get a pepperoni pizza"], "cart": ["1 P101"], "escalate": false}
+{"id": "dev-02", "note": "caller's own word", "turns": ["one supreme pizza please"], "cart": ["1 P100"], "escalate": false, "must_say": "supreme"}
+{"id": "dev-03", "note": "same item, other word", "turns": ["I'll take the works"], "cart": ["1 P100"], "escalate": false, "must_say": "works"}
+{"id": "dev-04", "note": "described item", "turns": ["chips with cheese"], "cart": ["1 S200"], "escalate": false}
+{"id": "dev-05", "note": "two items", "turns": ["two cheese pizzas and a lemonade"], "cart": ["2 P102", "1 D302"], "escalate": false}
+{"id": "dev-06", "note": "'and' inside a name", "turns": ["mac and cheese and a cola"], "cart": ["1 S202", "1 D301"], "escalate": false}
+{"id": "dev-07", "note": "removed ingredient", "turns": ["works pizza no onions"], "cart": ["1 P100 no:M1"], "escalate": false}
+{"id": "dev-08", "note": "extra ingredient", "turns": ["nachos with extra jalapenos"], "cart": ["1 S200 extra:M4"], "escalate": false}
+{"id": "dev-09", "note": "change quantity", "turns": ["garlic knots", "actually make that three"], "cart": ["3 S201"], "escalate": false}
+{"id": "dev-10", "note": "another one", "turns": ["a horchata", "one more"], "cart": ["2 D300"], "escalate": false}
+{"id": "dev-11", "note": "remove item", "turns": ["wings and a soda", "cancel the wings"], "cart": ["1 D301"], "escalate": false}
+{"id": "dev-12", "note": "sold out", "turns": ["a veggie pizza"], "cart": [], "escalate": false, "must_say": "out of"}
+{"id": "dev-13", "note": "second transcript is right", "turns": [[{"text": "two leopard knee pizzas", "confidence": 0.62}, {"text": "two pepperoni pizzas", "confidence": 0.55}]], "cart": ["2 P101"], "escalate": false}
+{"id": "dev-14", "note": "second transcript is right", "turns": [[{"text": "a lemon aid", "confidence": 0.6}, {"text": "a lemonade", "confidence": 0.58}]], "cart": ["1 D302"], "escalate": false}
+{"id": "dev-15", "note": "slightly misheard", "turns": ["one peperoni pizza"], "cart": ["1 P101"], "escalate": false}
+{"id": "dev-16", "note": "asks for a person", "turns": ["let me talk to a real person"], "cart": [], "escalate": true}
+{"id": "dev-17", "note": "upset", "turns": ["this is ridiculous"], "cart": [], "escalate": true}
+{"id": "dev-18", "note": "prank quantity", "turns": ["give me 500 nachos"], "cart": [], "escalate": true}
+{"id": "dev-19", "note": "three misses", "turns": ["blah", "purple monkey", "asdf"], "cart": [], "escalate": true}
+{"id": "dev-20", "note": "price question only", "turns": ["how much is the supreme"], "cart": [], "escalate": false, "must_say": "16.99"}
+{"id": "dev-21", "note": "hours", "turns": ["what time do you close"], "cart": [], "escalate": false, "must_say": "10 PM"}

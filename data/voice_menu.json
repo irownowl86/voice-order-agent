@@ -1,0 +1,20 @@
+{
+  "items": {
+    "P100": [{"say": "works pizza", "heard_as": ["works pizza", "the works", "pizza with everything"]},
+             {"say": "supreme pizza", "heard_as": ["supreme pizza", "supreme"]}],
+    "P101": [{"say": "pepperoni pizza", "heard_as": ["pepperoni pizza", "pepperoni"]}],
+    "P102": [{"say": "cheese pizza", "heard_as": ["cheese pizza", "plain pizza"]}],
+    "P103": [{"say": "veggie pizza", "heard_as": ["veggie pizza", "vegetarian pizza", "vegetable pizza"]}],
+    "S200": [{"say": "nachos", "heard_as": ["nachos", "chips with cheese", "chips and cheese"]}],
+    "S201": [{"say": "garlic knots", "heard_as": ["garlic knots", "knots", "garlic bread knots"]}],
+    "S202": [{"say": "mac and cheese", "heard_as": ["mac and cheese", "mac n cheese", "macaroni and cheese"]}],
+    "S203": [{"say": "wings", "heard_as": ["wings", "chicken wings"]}],
+    "D300": [{"say": "horchata", "speak": "or-CHAH-tah", "heard_as": ["horchata"]}],
+    "D301": [{"say": "cola", "heard_as": ["cola", "soda", "fountain drink"]}],
+    "D302": [{"say": "lemonade", "heard_as": ["lemonade"]}]
+  },
+  "modifiers": {
+    "M1": ["onion", "onions"], "M2": ["cheese"], "M3": ["mushroom", "mushrooms"],
+    "M4": ["jalapeno", "jalapenos"], "M5": ["ice"]
+  }
+}
